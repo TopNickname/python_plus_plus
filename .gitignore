@@ -1,0 +1,8 @@
+# Сгенерированные артефакты сборки и IDE.
+build/
+.vs/
+out/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
